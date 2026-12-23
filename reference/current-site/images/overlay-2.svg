@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="447" height="745" viewBox="0 0 447 745" fill="none">
+  <rect data-figma-bg-blur-radius="28" x="298" y="298" width="149" height="149" fill="#292929" fill-opacity="0.5"></rect>
+  <rect data-figma-bg-blur-radius="77" x="298" y="447" width="149" height="149" fill="#151515" fill-opacity="0.3"></rect>
+  <rect data-figma-bg-blur-radius="25" x="149" y="298" width="149" height="149" fill="#1D1D1D" fill-opacity="0.3"></rect>
+  <rect data-figma-bg-blur-radius="25" x="298" y="149" width="149" height="149" fill="#1D1D1D" fill-opacity="0.3"></rect>
+  <rect data-figma-bg-blur-radius="200" x="149" y="596" width="149" height="149" fill="#171717" fill-opacity="0.2"></rect>
+  <rect data-figma-bg-blur-radius="100" x="149" y="447" width="149" height="149" fill="#2A2A2A" fill-opacity="0.3"></rect>
+  <rect data-figma-bg-blur-radius="100" x="149" width="149" height="149" fill="#2A2A2A" fill-opacity="0.3"></rect>
+  <rect data-figma-bg-blur-radius="200" y="596" width="149" height="149" fill="#1D1D1D" fill-opacity="0.3"></rect>
+  <rect data-figma-bg-blur-radius="50" y="149" width="149" height="149" fill="#191919" fill-opacity="0.5"></rect>
+  <defs>
+    <clipPath id="bgblur_0_55_4_clip_path" transform="translate(-270 -270)">
+      <rect x="298" y="298" width="149" height="149"></rect>
+    </clipPath>
+    <clipPath id="bgblur_1_55_4_clip_path" transform="translate(-221 -370)">
+      <rect x="298" y="447" width="149" height="149"></rect>
+    </clipPath>
+    <clipPath id="bgblur_2_55_4_clip_path" transform="translate(-124 -273)">
+      <rect x="149" y="298" width="149" height="149"></rect>
+    </clipPath>
+    <clipPath id="bgblur_3_55_4_clip_path" transform="translate(-273 -124)">
+      <rect x="298" y="149" width="149" height="149"></rect>
+    </clipPath>
+    <clipPath id="bgblur_4_55_4_clip_path" transform="translate(51 -396)">
+      <rect x="149" y="596" width="149" height="149"></rect>
+    </clipPath>
+    <clipPath id="bgblur_5_55_4_clip_path" transform="translate(-49 -347)">
+      <rect x="149" y="447" width="149" height="149"></rect>
+    </clipPath>
+    <clipPath id="bgblur_6_55_4_clip_path" transform="translate(-49 100)">
+      <rect x="149" width="149" height="149"></rect>
+    </clipPath>
+    <clipPath id="bgblur_7_55_4_clip_path" transform="translate(200 -396)">
+      <rect y="596" width="149" height="149"></rect>
+    </clipPath>
+    <clipPath id="bgblur_8_55_4_clip_path" transform="translate(50 -99)">
+      <rect y="149" width="149" height="149"></rect>
+    </clipPath>
+  </defs>
+</svg>

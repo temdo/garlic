@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="60" height="60" viewBox="0 0 60 60" fill="none">
+  <path d="M30 0L0 11.25V18.7501L30 30L60 18.7501L60 11.25L30 0Z" fill="url(#paint0_radial_27_596)"></path>
+  <path d="M60 19.2122L59.9997 24.7575L30 36.0075L0.000210106 24.7575L0 22.4768V33.7501L30 45L60 33.7501L60 19.2122Z" fill="url(#paint1_radial_27_596)"></path>
+  <path d="M60 34.2122L59.9997 39.7575L30 51.0075L0.000210106 39.7575L0 37.4768V48.75L30 60L60 48.75V34.2122Z" fill="url(#paint2_radial_27_596)"></path>
+  <defs>
+    <radialGradient id="paint0_radial_27_596" cx="0" cy="0" r="1" gradientTransform="matrix(-39.4328 25.1138 -27.457 -39.4328 36.7974 41.3479)" gradientUnits="userSpaceOnUse">
+      <stop offset="0.303078" stop-color="#F9F3E3"></stop>
+      <stop offset="0.460571" stop-color="#F2E6C5"></stop>
+      <stop offset="1" stop-color="#E6869A"></stop>
+    </radialGradient>
+    <radialGradient id="paint1_radial_27_596" cx="0" cy="0" r="1" gradientTransform="matrix(-39.4328 25.1138 -27.457 -39.4328 36.7974 41.3479)" gradientUnits="userSpaceOnUse">
+      <stop offset="0.303078" stop-color="#F9F3E3"></stop>
+      <stop offset="0.460571" stop-color="#F2E6C5"></stop>
+      <stop offset="1" stop-color="#E6869A"></stop>
+    </radialGradient>
+    <radialGradient id="paint2_radial_27_596" cx="0" cy="0" r="1" gradientTransform="matrix(-39.4328 25.1138 -27.457 -39.4328 36.7974 41.3479)" gradientUnits="userSpaceOnUse">
+      <stop offset="0.303078" stop-color="#F9F3E3"></stop>
+      <stop offset="0.460571" stop-color="#F2E6C5"></stop>
+      <stop offset="1" stop-color="#E6869A"></stop>
+    </radialGradient>
+  </defs>
+</svg>

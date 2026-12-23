@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="60" height="60" viewBox="0 0 60 60" fill="none">
+  <path d="M0.000488281 58L15.0005 58L22.5005 58C23.3446 48.8831 36.6563 48.8831 37.5005 58L45.0005 57.9999L60.0005 57.9999L60.0005 33.2239L37.5005 33.2239L37.5005 27.5064C37.5005 23.2961 34.1426 19.883 30.0005 19.883C25.8584 19.883 22.5005 23.2961 22.5005 27.5064L22.5005 33.2239L0.000486633 33.2239L0.000488281 58Z" fill="url(#paint0_radial_27_602)"></path>
+  <path d="M0.000487132 27.5064L16.8755 27.5064C16.8755 20.1384 22.7518 14.1655 30.0005 14.1655C37.2492 14.1655 43.1255 20.1384 43.1255 27.5064L60.0005 27.5064L60.0005 1.77794L0.000485567 1.77793L0.000487132 27.5064Z" fill="url(#paint1_radial_27_602)"></path>
+  <defs>
+    <radialGradient id="paint0_radial_27_602" cx="0" cy="0" r="1" gradientTransform="matrix(39.4328 -33.9036 27.457 53.2343 23.2031 2.18038)" gradientUnits="userSpaceOnUse">
+      <stop offset="0.303078" stop-color="#F9F3E3"></stop>
+      <stop offset="0.460571" stop-color="#F2E6C5"></stop>
+      <stop offset="1" stop-color="#E6869A"></stop>
+    </radialGradient>
+    <radialGradient id="paint1_radial_27_602" cx="0" cy="0" r="1" gradientTransform="matrix(39.4328 -33.9036 27.457 53.2343 23.2031 2.18038)" gradientUnits="userSpaceOnUse">
+      <stop offset="0.303078" stop-color="#F9F3E3"></stop>
+      <stop offset="0.460571" stop-color="#F2E6C5"></stop>
+      <stop offset="1" stop-color="#E6869A"></stop>
+    </radialGradient>
+  </defs>
+</svg>
