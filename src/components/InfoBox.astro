@@ -1,0 +1,16 @@
+---
+import type { ImageMetadata } from 'astro';
+
+interface Props {
+  icon: ImageMetadata;
+  size: number;
+  title: string;
+}
+const { icon, size, title } = Astro.props;
+---
+
+<div class="info-box">
+  <img src={icon.src} width={size} height={size} alt="" loading="lazy" />
+  <h3 set:html={title} />
+  <p><slot /></p>
+</div>

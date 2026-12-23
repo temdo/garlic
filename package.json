@@ -1,0 +1,27 @@
+{
+  "name": "garlic",
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=22.23.4"
+  },
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "check": "astro check && tsc -p src/worker",
+    "test": "node --test",
+    "preview": "astro build && wrangler dev",
+    "deploy": "astro build && wrangler deploy"
+  },
+  "dependencies": {
+    "@fontsource/poppins": "^5.3.1",
+    "@fontsource/tomorrow": "^5.3.1",
+    "astro": "^7.5.3"
+  },
+  "devDependencies": {
+    "@astrojs/check": "^0.9.12",
+    "@cloudflare/workers-types": "^5.20261217.1",
+    "typescript": "^6.0.3",
+    "wrangler": "^4.177.0"
+  }
+}

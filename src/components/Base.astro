@@ -1,0 +1,39 @@
+---
+import '@fontsource/poppins/latin-100.css';
+import '@fontsource/poppins/latin-400.css';
+import '@fontsource/poppins/latin-700.css';
+import '@fontsource/tomorrow/latin-400.css';
+import '@fontsource/tomorrow/latin-600.css';
+import '../styles/global.css';
+import logo from '../assets/logo.svg';
+
+interface Props {
+  title: string;
+  description?: string;
+  noindex?: boolean;
+}
+const { title, description, noindex } = Astro.props;
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title}</title>
+    {description && <meta name="description" content={description} />}
+    {noindex ? <meta name="robots" content="noindex" /> : <link rel="canonical" href={new URL(Astro.url.pathname, Astro.site)} />}
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+      <div class="container">
+        <a href="/"><img src={logo.src} width="109" height="31" alt="G.A.R.L.I.C. Engineering" /></a>
+      </div>
+    </header>
+    <slot />
+    <footer class="site-footer">
+      <div class="container"><p>© 2026 garlic.engineering</p></div>
+    </footer>
+  </body>
+</html>

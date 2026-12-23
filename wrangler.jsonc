@@ -1,0 +1,18 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "garlic",
+  "main": "src/worker/index.ts",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./dist",
+    "binding": "ASSETS",
+    "not_found_handling": "404-page",
+    "run_worker_first": ["/api/*"]
+  },
+  // RESEND_API_KEY, ENQUIRY_TO and ENQUIRY_FROM are set in the Cloudflare dashboard.
+  // Without keep_vars every deploy would delete them.
+  "keep_vars": true,
+  // Preview builds fail if this block is missing, even when it is empty.
+  "previews": {},
+  "observability": { "enabled": true }
+}

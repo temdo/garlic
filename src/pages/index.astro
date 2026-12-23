@@ -1,0 +1,115 @@
+---
+import { getImage } from 'astro:assets';
+import Base from '../components/Base.astro';
+import ContactForm from '../components/ContactForm.astro';
+import InfoBox from '../components/InfoBox.astro';
+import top from '../assets/top.jpg';
+import awareness from '../assets/gerlic1.svg';
+import decision from '../assets/garlic2.svg';
+import map from '../assets/map.svg';
+import layers from '../assets/layers.svg';
+import move from '../assets/move.svg';
+import transfer from '../assets/transfer.svg';
+import security from '../assets/security.svg';
+import inbox from '../assets/inbox.svg';
+import target from '../assets/target.svg';
+import sparks from '../assets/sparks.png';
+import cpu from '../assets/cpu.svg';
+
+const hero = await getImage({ src: top, format: 'webp', quality: 85 });
+const standards = ['ATAK and MIP 4.x.', 'NATO STANAGs', 'IEEE 12207', 'ISO 9001', 'ISO/IEC 27001'];
+---
+
+<Base
+  title="Home | garlic.engineering"
+  description="From tactical battlefield management to national-scale disaster response, G.A.R.L.I.C. delivers situational awareness in contested and infrastructure-denied environments."
+>
+  <main id="main">
+    <section class="hero" style={`--hero: url("${hero.src}")`}>
+      <div class="container">
+        <div class="hero-text">
+          <h1><span class="accent">M</span>ission-Critical <br />Information Fusion for Complex Crisis Management</h1>
+          <p class="lead">From tactical battlefield management to national-scale disaster response, G.A.R.L.I.C. delivers situational awareness in contested and infrastructure-denied environments.</p>
+          <a class="button" href="#contact">Request Technical Interoperability Roadmap</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="about divider-1">
+      <div class="container">
+        <p class="acronym"><b>G</b>round<br /><b>A</b>ir<br /><b>R</b>econnaissance<br /><b>L</b>ogistics<br /><b>I</b>ntegrated<br /><b>C</b>ommand</p>
+        <div>
+          <p class="lead first">Modern conflicts evolve in days, not years. G.A.R.L.I.C. is forged in a unique operational feedback loop, where our engineering team validates data fusion, EW-resilient communications, and autonomous orchestration in active, contested zones.</p>
+          <p class="lead">We don’t just simulate; we harden our architecture against real-world electronic interference and high-intensity kinetic variables to ensure <strong>Day-Zero Readiness.</strong></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="benefits divider-2">
+      <div class="container">
+        <InfoBox icon={awareness} size={248} title="Complete Situational<br>Awareness">Real-time battlefield view through<br />advanced sensor fusion and data<br />integration</InfoBox>
+        <InfoBox icon={decision} size={248} title="Enhanced Decision<br>Support">AI and machine learning predict<br />threats and suggest optimal<br />responses</InfoBox>
+      </div>
+    </section>
+
+    <section class="capabilities divider-3">
+      <div class="container">
+        <InfoBox icon={map} size={60} title="Common Operational Picture <br>(COP)">A single, shared, and consistent <br />display of critical data</InfoBox>
+        <InfoBox icon={layers} size={60} title="Cognitive Load Reduction &amp; Threat Prioritization">Focus on the <em>benefit</em> <br />to the commander.</InfoBox>
+        <InfoBox icon={move} size={60} title="Distributed Command &amp; Control (C2)">Scalability across <br />command levels.</InfoBox>
+      </div>
+      <div class="container">
+        <InfoBox icon={transfer} size={60} title="Predictive Logistics &amp; Sustenance">Main Supply Route (MSR) optimization for constant security and maintenance</InfoBox>
+        <InfoBox icon={security} size={60} title="DDIL-Resilient Architecture <br>for air-gapped operations">Independency from constant cloud connections</InfoBox>
+        <InfoBox icon={inbox} size={60} title="Manned-Unmanned Teaming <br>(MUM-T)">Combine human cognition <br />with machine precision</InfoBox>
+      </div>
+    </section>
+
+    <section class="company divider-2">
+      <div class="container">
+        <div class="row">
+          <img src={target.src} width="100" height="100" alt="" loading="lazy" />
+          <div>
+            <h3>Vision</h3>
+            <p>We aim to enhance situational awareness, operational efficiency, and decision-making processes by integrating cutting-edge technology with practical, field-tested solutions.</p>
+          </div>
+        </div>
+        <div class="row">
+          <img src={sparks.src} width="100" height="100" alt="" loading="lazy" />
+          <div>
+            <h3>Experience</h3>
+            <p>Our team comprises seasoned professionals with extensive backgrounds in military operations, technology development, and systems integration. We leverage our experience from global defense projects, ensuring our solutions are battle-tested and reliable. Our collaborative development approach involves close cooperation with military personnel to ensure our system meets real-world needs and expectations.</p>
+          </div>
+        </div>
+        <div class="row">
+          <img src={cpu.src} width="100" height="100" alt="" loading="lazy" />
+          <div>
+            <h3>Technology</h3>
+            <p>We utilize advanced technologies such as artificial intelligence, machine learning, and big data analytics to build robust, reliable, and efficient solutions. We prioritize cybersecurity and employ a modular architecture to facilitate easy upgrades and scalability.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="standards divider-3">
+      <ul class="container">
+        {standards.map((name) => (
+          <li>
+            <svg viewBox="0 0 512 512" width="24" height="24" fill="currentColor" aria-hidden="true"><path d="M504 256c0 136.967-111.033 248-248 248S8 392.967 8 256 119.033 8 256 8s248 111.033 248 248zM227.314 387.314l184-184c6.248-6.248 6.248-16.379 0-22.627l-22.627-22.627c-6.248-6.249-16.379-6.249-22.628 0L216 308.118l-70.059-70.059c-6.248-6.248-16.379-6.248-22.628 0l-22.627 22.627c-6.248 6.248-6.248 16.379 0 22.627l104 104c6.249 6.249 16.379 6.249 22.628.001z" /></svg>
+            {name}
+          </li>
+        ))}
+      </ul>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="container">
+        <div>
+          <p class="eyebrow">Contact us</p>
+          <h2>Request Technical Interoperability Roadmap</h2>
+        </div>
+        <div class="contact-form-wrap"><ContactForm /></div>
+      </div>
+    </section>
+  </main>
+</Base>
